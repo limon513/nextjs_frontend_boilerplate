@@ -1,0 +1,146 @@
+@import url("https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap");
+@import url("https://fonts.maateen.me/kalpurush/font.css");
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Kalpurush";
+  font-display: swap;
+  font-style: normal;
+  font-weight: 100 900;
+  src: url("/fonts/kalpurush.ttf") format("truetype"),
+    url("/fonts/kalpurushANSI.ttf") format("truetype");
+}
+
+* {
+  font-family: "Kalpurush", "Hind Siliguri", "Noto Sans Bengali", "Tiro Bangla",
+    sans-serif;
+  font-size: 18px;
+}
+.tiro-bangla-regular {
+  font-family: "Tiro Bangla", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tiro-bangla-regular-italic {
+  font-family: "Tiro Bangla", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hind-siliguri-light {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 300;
+}
+
+.hind-siliguri-regular {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 400;
+}
+
+.hind-siliguri-medium {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 500;
+}
+
+.hind-siliguri-semibold {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 600;
+}
+
+.hind-siliguri-bold {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 700;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 2px;
+  filter: invert(0.8);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  color: white;
+}
+
+input[type="week"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 2px;
+  filter: invert(0.8);
+}
+
+input[type="week"]::-webkit-calendar-picker-indicator:hover {
+  color: white;
+}
+input[type="month"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 2px;
+  filter: invert(0.8);
+}
+
+input[type="month"]::-webkit-calendar-picker-indicator:hover {
+  color: white;
+}
+
+@layer utilities {
+  @keyframes loader_562 {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    }
+    20% {
+      transform: scale(1, 2.5);
+      box-shadow: 0 0 50px rgba(255, 255, 255, 0.7);
+    }
+    40% {
+      transform: scale(1);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    }
+  }
+
+  .animate-loader {
+    animation: loader_562 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+  }
+}
+
+@keyframes spinner-fade {
+  0% {
+    background-color: #69717d;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.animate-spinner-fade {
+  animation: spinner-fade 1s linear infinite;
+}
+
+.ant-modal-content {
+  padding: 0px 10px !important;
+}
+
+.custom-range-picker .ant-picker-input input::placeholder {
+  color: #ccc !important;
+}
+
+/* Custom override for dark mode select */
+.custom-ant-select .ant-select-selector {
+  background-color: #111827 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+  border-radius: 0.375rem;
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+.custom-ant-select .ant-select-selection-placeholder {
+  color: #fff !important;
+}
+.custom-ant-select .ant-select-arrow {
+  color: #f3f4f6 !important;
+}
